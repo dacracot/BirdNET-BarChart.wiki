@@ -2,7 +2,7 @@
 
 * Installation Guide
 * Interface Guide
-    * General
+    * [General](General Interface Guide)
     * Dial
     * Bar Chart
     * Table
