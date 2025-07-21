@@ -3,7 +3,7 @@
 * Installation Guide
     * [[Raspberry Pi OS | Raspberry Pi OS Installation Guide]]
     * [[Prerequisites | Prerequisites Installation Guide]]
-    * [[BirdNET-Analyzer | BirdNET-Analyzer Installation Guide]]
+    * [[BirdNET Analyzer | BirdNET-Analyzer Installation Guide]]
     * [[This Software | This Software Installation Guide]]
 * Interface Guide
     * [[General | General Interface Guide]]
